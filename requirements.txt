@@ -1,0 +1,12 @@
+# ── Lorenz Attractor (lorenz_gpu.py) ──────────────────────────────────────────
+pyqtgraph>=0.14.0            # OpenGL scene graph and GPU rendering
+PyOpenGL>=3.1.10             # OpenGL bindings for Python
+PyOpenGL-accelerate>=3.1.10  # C-extension speedups for PyOpenGL
+PyQt5>=5.15.2                # Qt5 window/event system (backend for pyqtgraph)
+scipy>=1.7.0                 # ODE solver (odeint) for the Lorenz system
+numpy>=1.21.0                # Array math
+
+# ── Mandelbrot Explorer (mandelbrot.py) ───────────────────────────────────────
+matplotlib>=3.5.0            # Rendering and interactive figure
+numba>=0.55.0                # JIT + parallel CPU compilation (@njit, prange)
+# numpy already listed above — shared by both scripts
